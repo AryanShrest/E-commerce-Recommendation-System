@@ -389,6 +389,46 @@ class RecommendationSystem:
         self.hybrid_model.fit(self.interactions_df, self.products_df)
         self.is_trained = True
         
+    def get_recommendations_from_products(self, product_ids, n_recommendations=5):
+        """
+        Get recommendations based on products user has purchased
+        
+        Args:
+            product_ids: List of product IDs user has purchased
+            n_recommendations: Number of recommendations
+            
+        Returns:
+            DataFrame with recommended products
+        """
+        if not self.is_trained:
+            raise ValueError("Model not trained. Call train() first.")
+        
+        # Validate product IDs
+        valid_products = []
+        for pid in product_ids:
+            if pid in self.products_df['product_id'].values:
+                valid_products.append(pid)
+        
+        if not valid_products:
+            raise ValueError("None of the provided product IDs are valid")
+        
+        # Get similar products using content-based filtering
+        recommendations = self.hybrid_model.cb_model.recommend_for_user(
+            valid_products,
+            n_recommendations
+        )
+        
+        # Enrich with product details
+        rec_df = pd.DataFrame(recommendations)
+        if len(rec_df) > 0:
+            rec_df = rec_df.merge(
+                self.products_df,
+                on='product_id',
+                how='left'
+            )
+        
+        return rec_df
+    
     def get_recommendations(self, user_id, n_recommendations=5, method='hybrid'):
         """
         Get recommendations for a user
