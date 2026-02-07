@@ -132,60 +132,41 @@ class RecommendationGUI:
         )
         train_btn.pack(fill='x', padx=15, pady=10)
         
-        # User Selection
-        user_frame = tk.LabelFrame(
+        # Product Input
+        input_frame = tk.LabelFrame(
             parent,
-            text="User Selection",
+            text="What have you purchased?",
             font=('Arial', 12, 'bold'),
             bg=self.colors['white'],
             fg=self.colors['primary']
         )
-        user_frame.pack(fill='x', padx=15, pady=10)
+        input_frame.pack(fill='x', padx=15, pady=10)
         
         tk.Label(
-            user_frame,
-            text="User ID:",
+            input_frame,
+            text="Enter Product ID(s):",
             font=('Arial', 11),
             bg=self.colors['white']
         ).pack(pady=(10, 5))
         
-        self.user_id_var = tk.StringVar(value="1")
-        user_entry = tk.Entry(
-            user_frame,
-            textvariable=self.user_id_var,
+        self.purchased_products_var = tk.StringVar(value="")
+        product_entry = tk.Entry(
+            input_frame,
+            textvariable=self.purchased_products_var,
             font=('Arial', 11),
             justify='center'
         )
-        user_entry.pack(padx=10, pady=(0, 10), fill='x')
+        product_entry.pack(padx=10, pady=(0, 5), fill='x')
         
-        # Recommendation Method
-        method_frame = tk.LabelFrame(
-            parent,
-            text="Recommendation Method",
-            font=('Arial', 12, 'bold'),
+        tk.Label(
+            input_frame,
+            text="(Separate multiple IDs with commas)",
+            font=('Arial', 9, 'italic'),
             bg=self.colors['white'],
-            fg=self.colors['primary']
-        )
-        method_frame.pack(fill='x', padx=15, pady=10)
+            fg='gray'
+        ).pack(pady=(0, 10))
         
-        self.method_var = tk.StringVar(value="hybrid")
-        
-        methods = [
-            ("Hybrid (Best)", "hybrid"),
-            ("Collaborative Filtering", "collaborative"),
-            ("Content-Based", "content_based")
-        ]
-        
-        for text, value in methods:
-            rb = tk.Radiobutton(
-                method_frame,
-                text=text,
-                variable=self.method_var,
-                value=value,
-                font=('Arial', 10),
-                bg=self.colors['white']
-            )
-            rb.pack(anchor='w', padx=15, pady=3)
+
         
         # Number of Recommendations
         num_frame = tk.LabelFrame(
@@ -212,7 +193,7 @@ class RecommendationGUI:
         # Get Recommendations Button
         rec_btn = tk.Button(
             parent,
-            text="🎯 Get Recommendations",
+            text="🎯 Get Similar Recommendations",
             font=('Arial', 12, 'bold'),
             bg=self.colors['secondary'],
             fg=self.colors['white'],
@@ -404,7 +385,7 @@ class RecommendationGUI:
         thread.start()
         
     def get_recommendations(self):
-        """Get recommendations for a user"""
+        """Get recommendations based on purchased products"""
         if not self.is_trained:
             messagebox.showwarning(
                 "Warning",
@@ -413,23 +394,30 @@ class RecommendationGUI:
             return
         
         try:
-            user_id = int(self.user_id_var.get())
-            method = self.method_var.get()
+            purchased_input = self.purchased_products_var.get().strip()
+            if not purchased_input:
+                messagebox.showwarning(
+                    "Input Required",
+                    "Please enter at least one product ID that you have purchased!"
+                )
+                return
+            
+            # Parse product IDs
+            product_ids = [int(pid.strip()) for pid in purchased_input.split(',')]
             n_recs = self.num_recs_var.get()
             
-            self.update_status(f"Getting recommendations for user {user_id}...", 'warning')
+            self.update_status(f"Finding similar products to your purchases...", 'warning')
             
-            recommendations = self.rec_system.get_recommendations(
-                user_id=user_id,
-                n_recommendations=n_recs,
-                method=method
+            recommendations = self.rec_system.get_recommendations_from_products(
+                product_ids=product_ids,
+                n_recommendations=n_recs
             )
             
             self.display_results(recommendations)
             self.update_status(f"✅ Found {len(recommendations)} recommendations", 'success')
             
         except ValueError:
-            messagebox.showerror("Error", "Please enter a valid user ID (number)")
+            messagebox.showerror("Error", "Please enter valid product ID(s) (numbers only)")
         except Exception as e:
             messagebox.showerror("Error", f"Failed to get recommendations:\n{str(e)}")
             self.update_status(f"❌ Error: {str(e)}", 'danger')
