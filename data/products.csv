@@ -1,0 +1,499 @@
+product_id,name,category,subcategory,brand,price,rating,stock,description
+1,Apple Premium Watches,Electronics,Smart Watches,Apple,2237.57,3.5,71,High-quality smart watches from Apple. Perfect for everyday use.
+2,HP Advanced Watches,Electronics,Smart Watches,HP,306.47,3.8,15,High-quality smart watches from HP. Perfect for everyday use.
+3,Samsung Advanced Laptops,Electronics,Laptops,Samsung,1825.96,4.1,366,Discover the perfect blend of style and functionality with Samsung.
+4,Samsung Deluxe Headphones,Electronics,Headphones,Samsung,1788.33,4.6,3,Experience premium quality with this headphones by Samsung.
+5,LG Classic Watches,Electronics,Smart Watches,LG,869.72,3.4,390,LG's latest smart watches featuring advanced technology.
+6,Apple Modern Smartphones,Electronics,Smartphones,Apple,335.31,4.7,309,Apple's latest smartphones featuring advanced technology.
+7,Apple Deluxe Consoles,Electronics,Gaming Consoles,Apple,1631.87,4.9,193,High-quality gaming consoles from Apple. Perfect for everyday use.
+8,Sony Basic Cameras,Electronics,Cameras,Sony,2662.08,3.7,98,High-quality cameras from Sony. Perfect for everyday use.
+9,HP Smart Smartphones,Electronics,Smartphones,HP,2330.55,5.0,437,Experience premium quality with this smartphones by HP.
+10,Apple Modern Consoles,Electronics,Gaming Consoles,Apple,870.02,4.3,186,Experience premium quality with this gaming consoles by Apple.
+11,Sony Smart Tablets,Electronics,Tablets,Sony,2027.02,4.4,349,High-quality tablets from Sony. Perfect for everyday use.
+12,HP Ultra Cameras,Electronics,Cameras,HP,1625.71,3.5,236,Top-rated cameras designed for maximum performance.
+13,HP Advanced Tablets,Electronics,Tablets,HP,697.86,3.6,393,High-quality tablets from HP. Perfect for everyday use.
+14,Lenovo Premium Laptops,Electronics,Laptops,Lenovo,2424.89,3.8,33,Experience premium quality with this laptops by Lenovo.
+15,HP Classic Cameras,Electronics,Cameras,HP,677.25,4.0,452,Top-rated cameras designed for maximum performance.
+16,Sony Ultra Laptops,Electronics,Laptops,Sony,777.55,4.1,134,Discover the perfect blend of style and functionality with Sony.
+17,Dell Modern Headphones,Electronics,Headphones,Dell,1117.89,5.0,70,Discover the perfect blend of style and functionality with Dell.
+18,Apple Premium Headphones,Electronics,Headphones,Apple,2590.25,3.3,81,Top-rated headphones designed for maximum performance.
+19,Apple Modern Cameras,Electronics,Cameras,Apple,1175.78,5.0,270,Apple's latest cameras featuring advanced technology.
+20,Lenovo Premium Cameras,Electronics,Cameras,Lenovo,2056.84,3.2,453,Discover the perfect blend of style and functionality with Lenovo.
+21,Sony Classic Consoles,Electronics,Gaming Consoles,Sony,379.08,3.9,232,High-quality gaming consoles from Sony. Perfect for everyday use.
+22,HP Essential Watches,Electronics,Smart Watches,HP,2917.07,4.5,259,High-quality smart watches from HP. Perfect for everyday use.
+23,HP Essential Consoles,Electronics,Gaming Consoles,HP,2532.92,4.0,101,Experience premium quality with this gaming consoles by HP.
+24,Lenovo Ultra Tablets,Electronics,Tablets,Lenovo,1641.17,4.6,271,High-quality tablets from Lenovo. Perfect for everyday use.
+25,Sony Deluxe Cameras,Electronics,Cameras,Sony,107.46,4.9,449,Sony's latest cameras featuring advanced technology.
+26,Apple Smart Laptops,Electronics,Laptops,Apple,2640.13,4.9,43,Top-rated laptops designed for maximum performance.
+27,Apple Advanced Consoles,Electronics,Gaming Consoles,Apple,2309.21,3.3,243,Discover the perfect blend of style and functionality with Apple.
+28,Sony Advanced Laptops,Electronics,Laptops,Sony,2623.68,3.8,108,Discover the perfect blend of style and functionality with Sony.
+29,HP Smart Consoles,Electronics,Gaming Consoles,HP,2153.2,3.8,343,HP's latest gaming consoles featuring advanced technology.
+30,Dell Deluxe Headphones,Electronics,Headphones,Dell,406.96,3.4,173,High-quality headphones from Dell. Perfect for everyday use.
+31,Dell Smart Cameras,Electronics,Cameras,Dell,1785.9,3.0,362,High-quality cameras from Dell. Perfect for everyday use.
+32,Apple Premium Laptops,Electronics,Laptops,Apple,2585.92,3.1,121,Apple's latest laptops featuring advanced technology.
+33,LG Smart Watches,Electronics,Smart Watches,LG,1640.74,4.4,451,Discover the perfect blend of style and functionality with LG.
+34,LG Smart Cameras,Electronics,Cameras,LG,2364.63,4.6,97,High-quality cameras from LG. Perfect for everyday use.
+35,HP Modern Smartphones,Electronics,Smartphones,HP,1095.18,3.8,442,High-quality smartphones from HP. Perfect for everyday use.
+36,HP Pro Watches,Electronics,Smart Watches,HP,228.81,4.5,409,High-quality smart watches from HP. Perfect for everyday use.
+37,Samsung Smart Laptops,Electronics,Laptops,Samsung,1632.04,3.3,93,Samsung's latest laptops featuring advanced technology.
+38,Samsung Pro Headphones,Electronics,Headphones,Samsung,1357.24,4.7,281,High-quality headphones from Samsung. Perfect for everyday use.
+39,HP Advanced Smartphones,Electronics,Smartphones,HP,2516.28,4.9,474,Experience premium quality with this smartphones by HP.
+40,LG Deluxe Laptops,Electronics,Laptops,LG,1470.01,4.7,462,High-quality laptops from LG. Perfect for everyday use.
+41,LG Premium Laptops,Electronics,Laptops,LG,2956.66,3.5,401,Top-rated laptops designed for maximum performance.
+42,LG Advanced Tablets,Electronics,Tablets,LG,2002.52,4.0,97,LG's latest tablets featuring advanced technology.
+43,Apple Basic Laptops,Electronics,Laptops,Apple,2220.42,3.1,160,High-quality laptops from Apple. Perfect for everyday use.
+44,Dell Deluxe Smartphones,Electronics,Smartphones,Dell,1533.41,4.7,80,High-quality smartphones from Dell. Perfect for everyday use.
+45,Apple Ultra Cameras,Electronics,Cameras,Apple,252.14,3.1,441,Experience premium quality with this cameras by Apple.
+46,Apple Basic Headphones,Electronics,Headphones,Apple,776.34,4.2,317,High-quality headphones from Apple. Perfect for everyday use.
+47,HP Basic Headphones,Electronics,Headphones,HP,1717.42,3.6,133,Experience premium quality with this headphones by HP.
+48,HP Classic Watches,Electronics,Smart Watches,HP,754.12,3.8,343,HP's latest smart watches featuring advanced technology.
+49,Sony Pro Headphones,Electronics,Headphones,Sony,77.48,4.2,288,High-quality headphones from Sony. Perfect for everyday use.
+50,Dell Smart Smartphones,Electronics,Smartphones,Dell,1542.36,3.3,178,High-quality smartphones from Dell. Perfect for everyday use.
+51,Sony Essential Laptops,Electronics,Laptops,Sony,515.35,4.7,360,Sony's latest laptops featuring advanced technology.
+52,Lenovo Advanced Cameras,Electronics,Cameras,Lenovo,73.08,4.6,153,High-quality cameras from Lenovo. Perfect for everyday use.
+53,Sony Pro Laptops,Electronics,Laptops,Sony,2674.65,4.5,79,Sony's latest laptops featuring advanced technology.
+54,Dell Smart Tablets,Electronics,Tablets,Dell,2166.96,3.4,324,Dell's latest tablets featuring advanced technology.
+55,LG Essential Cameras,Electronics,Cameras,LG,2720.74,4.7,47,Top-rated cameras designed for maximum performance.
+56,Sony Premium Consoles,Electronics,Gaming Consoles,Sony,60.46,4.5,326,Sony's latest gaming consoles featuring advanced technology.
+57,HP Deluxe Laptops,Electronics,Laptops,HP,1677.46,3.9,4,High-quality laptops from HP. Perfect for everyday use.
+58,HP Ultra Smartphones,Electronics,Smartphones,HP,1659.49,4.7,298,Discover the perfect blend of style and functionality with HP.
+59,LG Ultra Laptops,Electronics,Laptops,LG,173.4,3.7,477,High-quality laptops from LG. Perfect for everyday use.
+60,Samsung Smart Tablets,Electronics,Tablets,Samsung,2017.45,3.7,286,Top-rated tablets designed for maximum performance.
+61,HP Ultra Cameras,Electronics,Cameras,HP,2781.0,3.5,83,Experience premium quality with this cameras by HP.
+62,Apple Ultra Headphones,Electronics,Headphones,Apple,2222.87,3.7,476,Top-rated headphones designed for maximum performance.
+63,HP Smart Consoles,Electronics,Gaming Consoles,HP,837.08,4.6,55,Top-rated gaming consoles designed for maximum performance.
+64,Apple Deluxe Consoles,Electronics,Gaming Consoles,Apple,706.18,4.6,235,Apple's latest gaming consoles featuring advanced technology.
+65,Lenovo Smart Tablets,Electronics,Tablets,Lenovo,707.62,4.3,204,Lenovo's latest tablets featuring advanced technology.
+66,Lenovo Pro Tablets,Electronics,Tablets,Lenovo,2902.32,3.6,328,Discover the perfect blend of style and functionality with Lenovo.
+67,HP Advanced Headphones,Electronics,Headphones,HP,1026.89,3.1,449,HP's latest headphones featuring advanced technology.
+68,Dell Essential Laptops,Electronics,Laptops,Dell,162.86,4.2,176,Dell's latest laptops featuring advanced technology.
+69,Dell Advanced Headphones,Electronics,Headphones,Dell,391.16,4.8,97,Dell's latest headphones featuring advanced technology.
+70,HP Modern Smartphones,Electronics,Smartphones,HP,54.99,4.9,275,Experience premium quality with this smartphones by HP.
+71,LG Pro Tablets,Electronics,Tablets,LG,2849.18,4.8,319,LG's latest tablets featuring advanced technology.
+72,Lenovo Pro Watches,Electronics,Smart Watches,Lenovo,2173.28,3.6,158,Top-rated smart watches designed for maximum performance.
+73,LG Essential Tablets,Electronics,Tablets,LG,1685.52,3.4,340,Top-rated tablets designed for maximum performance.
+74,HP Ultra Watches,Electronics,Smart Watches,HP,1865.77,3.6,280,High-quality smart watches from HP. Perfect for everyday use.
+75,Sony Smart Tablets,Electronics,Tablets,Sony,1318.17,4.2,335,Sony's latest tablets featuring advanced technology.
+76,LG Deluxe Headphones,Electronics,Headphones,LG,2043.1,4.0,406,Experience premium quality with this headphones by LG.
+77,Apple Essential Watches,Electronics,Smart Watches,Apple,1570.58,4.3,171,High-quality smart watches from Apple. Perfect for everyday use.
+78,Lenovo Smart Consoles,Electronics,Gaming Consoles,Lenovo,2034.75,3.4,101,Experience premium quality with this gaming consoles by Lenovo.
+79,Apple Smart Smartphones,Electronics,Smartphones,Apple,2952.61,4.2,393,High-quality smartphones from Apple. Perfect for everyday use.
+80,LG Basic Headphones,Electronics,Headphones,LG,623.58,4.4,253,Top-rated headphones designed for maximum performance.
+81,Samsung Premium Laptops,Electronics,Laptops,Samsung,2683.35,4.7,453,High-quality laptops from Samsung. Perfect for everyday use.
+82,LG Smart Consoles,Electronics,Gaming Consoles,LG,568.87,4.9,265,Top-rated gaming consoles designed for maximum performance.
+83,Dell Smart Smartphones,Electronics,Smartphones,Dell,2756.54,3.2,68,Top-rated smartphones designed for maximum performance.
+84,Levis Advanced Watches,Fashion,Watches,Levis,305.82,4.9,456,Top-rated watches designed for maximum performance.
+85,Puma Advanced Bags,Fashion,Bags,Puma,224.84,4.8,228,Experience premium quality with this bags by Puma.
+86,Puma Deluxe Watches,Fashion,Watches,Puma,236.03,4.5,430,Puma's latest watches featuring advanced technology.
+87,Puma Advanced Jewelry,Fashion,Jewelry,Puma,252.61,3.5,225,High-quality jewelry from Puma. Perfect for everyday use.
+88,Zara Smart Watches,Fashion,Watches,Zara,150.42,3.6,276,High-quality watches from Zara. Perfect for everyday use.
+89,Adidas Smart Clothing,Fashion,Womens Clothing,Adidas,203.86,3.3,109,High-quality womens clothing from Adidas. Perfect for everyday use.
+90,H&M Classic Accessories,Fashion,Accessories,H&M,280.45,3.8,105,Top-rated accessories designed for maximum performance.
+91,Puma Basic Accessories,Fashion,Accessories,Puma,474.11,3.0,450,Discover the perfect blend of style and functionality with Puma.
+92,H&M Premium Accessories,Fashion,Accessories,H&M,472.52,3.6,199,Top-rated accessories designed for maximum performance.
+93,Gucci Advanced Bags,Fashion,Bags,Gucci,403.94,4.8,249,Experience premium quality with this bags by Gucci.
+94,H&M Deluxe Shoes,Fashion,Shoes,H&M,33.93,3.7,347,Top-rated shoes designed for maximum performance.
+95,Adidas Deluxe Watches,Fashion,Watches,Adidas,461.38,5.0,273,High-quality watches from Adidas. Perfect for everyday use.
+96,Levis Basic Accessories,Fashion,Accessories,Levis,338.24,3.2,219,Experience premium quality with this accessories by Levis.
+97,H&M Ultra Jewelry,Fashion,Jewelry,H&M,44.14,3.8,108,Top-rated jewelry designed for maximum performance.
+98,Zara Modern Shoes,Fashion,Shoes,Zara,153.56,4.9,215,Zara's latest shoes featuring advanced technology.
+99,Nike Deluxe Jewelry,Fashion,Jewelry,Nike,29.3,4.1,487,Nike's latest jewelry featuring advanced technology.
+100,Gucci Pro Clothing,Fashion,Womens Clothing,Gucci,394.99,4.3,386,High-quality womens clothing from Gucci. Perfect for everyday use.
+101,Adidas Premium Clothing,Fashion,Womens Clothing,Adidas,318.24,3.5,242,High-quality womens clothing from Adidas. Perfect for everyday use.
+102,Adidas Deluxe Bags,Fashion,Bags,Adidas,355.74,4.5,85,Discover the perfect blend of style and functionality with Adidas.
+103,Gucci Pro Bags,Fashion,Bags,Gucci,393.34,3.3,159,High-quality bags from Gucci. Perfect for everyday use.
+104,Nike Essential Bags,Fashion,Bags,Nike,296.38,4.8,192,Top-rated bags designed for maximum performance.
+105,Adidas Pro Watches,Fashion,Watches,Adidas,304.21,4.7,124,High-quality watches from Adidas. Perfect for everyday use.
+106,Puma Essential Watches,Fashion,Watches,Puma,428.14,4.2,61,Discover the perfect blend of style and functionality with Puma.
+107,Nike Classic Jewelry,Fashion,Jewelry,Nike,275.72,4.3,35,Discover the perfect blend of style and functionality with Nike.
+108,Zara Premium Watches,Fashion,Watches,Zara,427.8,4.6,54,Top-rated watches designed for maximum performance.
+109,Gucci Deluxe Shoes,Fashion,Shoes,Gucci,359.51,3.9,375,Discover the perfect blend of style and functionality with Gucci.
+110,Zara Basic Watches,Fashion,Watches,Zara,407.94,4.1,247,Top-rated watches designed for maximum performance.
+111,Puma Basic Accessories,Fashion,Accessories,Puma,148.83,4.7,425,High-quality accessories from Puma. Perfect for everyday use.
+112,H&M Smart Shoes,Fashion,Shoes,H&M,380.23,4.1,342,Top-rated shoes designed for maximum performance.
+113,Nike Deluxe Shoes,Fashion,Shoes,Nike,428.46,3.4,108,Nike's latest shoes featuring advanced technology.
+114,Zara Classic Jewelry,Fashion,Jewelry,Zara,154.24,4.2,450,Zara's latest jewelry featuring advanced technology.
+115,Nike Advanced Bags,Fashion,Bags,Nike,475.07,3.2,368,Top-rated bags designed for maximum performance.
+116,Levis Smart Accessories,Fashion,Accessories,Levis,351.49,4.3,251,Top-rated accessories designed for maximum performance.
+117,Nike Pro Jewelry,Fashion,Jewelry,Nike,161.23,3.8,124,Nike's latest jewelry featuring advanced technology.
+118,Levis Classic Watches,Fashion,Watches,Levis,247.17,4.1,217,Discover the perfect blend of style and functionality with Levis.
+119,Zara Deluxe Shoes,Fashion,Shoes,Zara,150.04,3.5,61,Experience premium quality with this shoes by Zara.
+120,Nike Advanced Shoes,Fashion,Shoes,Nike,476.42,4.4,98,Experience premium quality with this shoes by Nike.
+121,H&M Essential Watches,Fashion,Watches,H&M,367.8,5.0,268,Discover the perfect blend of style and functionality with H&M.
+122,Nike Smart Shoes,Fashion,Shoes,Nike,162.2,3.7,154,High-quality shoes from Nike. Perfect for everyday use.
+123,Levis Ultra Watches,Fashion,Watches,Levis,151.67,4.9,283,Levis's latest watches featuring advanced technology.
+124,Adidas Deluxe Watches,Fashion,Watches,Adidas,69.24,3.0,145,Top-rated watches designed for maximum performance.
+125,H&M Classic Accessories,Fashion,Accessories,H&M,108.49,3.1,481,Top-rated accessories designed for maximum performance.
+126,Puma Pro Clothing,Fashion,Mens Clothing,Puma,212.34,3.1,322,High-quality mens clothing from Puma. Perfect for everyday use.
+127,Adidas Basic Clothing,Fashion,Womens Clothing,Adidas,475.58,3.2,127,High-quality womens clothing from Adidas. Perfect for everyday use.
+128,Puma Modern Bags,Fashion,Bags,Puma,311.03,4.6,115,Discover the perfect blend of style and functionality with Puma.
+129,H&M Deluxe Accessories,Fashion,Accessories,H&M,162.73,4.2,219,H&M's latest accessories featuring advanced technology.
+130,Levis Premium Bags,Fashion,Bags,Levis,312.62,4.5,485,Experience premium quality with this bags by Levis.
+131,Adidas Essential Watches,Fashion,Watches,Adidas,337.01,3.3,88,Discover the perfect blend of style and functionality with Adidas.
+132,Adidas Premium Clothing,Fashion,Mens Clothing,Adidas,216.09,4.4,240,Adidas's latest mens clothing featuring advanced technology.
+133,Adidas Essential Clothing,Fashion,Mens Clothing,Adidas,359.34,4.4,232,High-quality mens clothing from Adidas. Perfect for everyday use.
+134,Adidas Essential Watches,Fashion,Watches,Adidas,398.16,4.3,338,Experience premium quality with this watches by Adidas.
+135,Nike Advanced Accessories,Fashion,Accessories,Nike,127.91,3.3,136,Experience premium quality with this accessories by Nike.
+136,Nike Ultra Clothing,Fashion,Mens Clothing,Nike,400.46,4.2,422,Discover the perfect blend of style and functionality with Nike.
+137,H&M Pro Shoes,Fashion,Shoes,H&M,244.98,3.6,206,H&M's latest shoes featuring advanced technology.
+138,Levis Deluxe Bags,Fashion,Bags,Levis,230.12,4.2,455,Top-rated bags designed for maximum performance.
+139,Zara Basic Watches,Fashion,Watches,Zara,140.18,3.2,492,Discover the perfect blend of style and functionality with Zara.
+140,Nike Essential Bags,Fashion,Bags,Nike,296.6,4.5,89,Top-rated bags designed for maximum performance.
+141,Gucci Deluxe Bags,Fashion,Bags,Gucci,459.71,3.4,299,Top-rated bags designed for maximum performance.
+142,Puma Deluxe Watches,Fashion,Watches,Puma,485.15,3.9,209,Puma's latest watches featuring advanced technology.
+143,Gucci Pro Shoes,Fashion,Shoes,Gucci,431.71,3.7,355,Top-rated shoes designed for maximum performance.
+144,Gucci Modern Shoes,Fashion,Shoes,Gucci,410.51,4.1,232,High-quality shoes from Gucci. Perfect for everyday use.
+145,Zara Classic Shoes,Fashion,Shoes,Zara,75.64,4.5,442,Discover the perfect blend of style and functionality with Zara.
+146,Nike Advanced Jewelry,Fashion,Jewelry,Nike,241.75,3.1,265,Nike's latest jewelry featuring advanced technology.
+147,Puma Deluxe Bags,Fashion,Bags,Puma,320.2,4.5,104,Puma's latest bags featuring advanced technology.
+148,Adidas Essential Bags,Fashion,Bags,Adidas,230.3,4.4,62,High-quality bags from Adidas. Perfect for everyday use.
+149,Levis Smart Watches,Fashion,Watches,Levis,360.7,3.6,7,Discover the perfect blend of style and functionality with Levis.
+150,Nike Smart Accessories,Fashion,Accessories,Nike,496.28,4.8,236,High-quality accessories from Nike. Perfect for everyday use.
+151,Puma Ultra Watches,Fashion,Watches,Puma,259.22,4.4,260,Puma's latest watches featuring advanced technology.
+152,Puma Deluxe Accessories,Fashion,Accessories,Puma,490.52,3.5,282,Experience premium quality with this accessories by Puma.
+153,Adidas Basic Accessories,Fashion,Accessories,Adidas,263.96,4.8,442,High-quality accessories from Adidas. Perfect for everyday use.
+154,Puma Modern Shoes,Fashion,Shoes,Puma,183.14,4.6,136,High-quality shoes from Puma. Perfect for everyday use.
+155,Gucci Essential Shoes,Fashion,Shoes,Gucci,421.99,4.2,337,Top-rated shoes designed for maximum performance.
+156,Adidas Deluxe Jewelry,Fashion,Jewelry,Adidas,278.52,3.7,282,Discover the perfect blend of style and functionality with Adidas.
+157,H&M Classic Accessories,Fashion,Accessories,H&M,437.41,5.0,122,Discover the perfect blend of style and functionality with H&M.
+158,Adidas Modern Accessories,Fashion,Accessories,Adidas,40.95,4.5,361,Top-rated accessories designed for maximum performance.
+159,Gucci Ultra Accessories,Fashion,Accessories,Gucci,257.76,3.1,257,Discover the perfect blend of style and functionality with Gucci.
+160,Puma Pro Shoes,Fashion,Shoes,Puma,439.61,3.9,269,Top-rated shoes designed for maximum performance.
+161,Gucci Ultra Clothing,Fashion,Mens Clothing,Gucci,216.79,4.3,79,High-quality mens clothing from Gucci. Perfect for everyday use.
+162,Puma Essential Accessories,Fashion,Accessories,Puma,182.51,4.4,332,High-quality accessories from Puma. Perfect for everyday use.
+163,Zara Advanced Jewelry,Fashion,Jewelry,Zara,202.4,3.6,367,Top-rated jewelry designed for maximum performance.
+164,Levis Premium Jewelry,Fashion,Jewelry,Levis,316.38,3.5,350,Levis's latest jewelry featuring advanced technology.
+165,Gucci Pro Clothing,Fashion,Womens Clothing,Gucci,228.31,3.2,324,High-quality womens clothing from Gucci. Perfect for everyday use.
+166,Adidas Essential Accessories,Fashion,Accessories,Adidas,453.64,3.1,407,High-quality accessories from Adidas. Perfect for everyday use.
+167,Philips Classic Bedding,Home & Kitchen,Bedding,Philips,439.23,3.5,210,Discover the perfect blend of style and functionality with Philips.
+168,Lodge Ultra Lighting,Home & Kitchen,Lighting,Lodge,182.43,3.2,445,Top-rated lighting designed for maximum performance.
+169,OXO Smart Storage,Home & Kitchen,Storage,OXO,505.2,4.2,118,Top-rated storage designed for maximum performance.
+170,Philips Deluxe Lighting,Home & Kitchen,Lighting,Philips,266.5,3.0,411,Top-rated lighting designed for maximum performance.
+171,OXO Advanced Bedding,Home & Kitchen,Bedding,OXO,170.61,3.9,176,Discover the perfect blend of style and functionality with OXO.
+172,OXO Modern Bedding,Home & Kitchen,Bedding,OXO,694.96,3.9,154,Experience premium quality with this bedding by OXO.
+173,Lodge Deluxe Decor,Home & Kitchen,Decor,Lodge,120.05,3.8,183,Discover the perfect blend of style and functionality with Lodge.
+174,OXO Essential Bedding,Home & Kitchen,Bedding,OXO,36.61,4.7,202,OXO's latest bedding featuring advanced technology.
+175,Cuisinart Premium Furniture,Home & Kitchen,Furniture,Cuisinart,911.96,4.5,426,Cuisinart's latest furniture featuring advanced technology.
+176,Lodge Smart Cookware,Home & Kitchen,Cookware,Lodge,612.96,3.7,325,Experience premium quality with this cookware by Lodge.
+177,Philips Ultra Storage,Home & Kitchen,Storage,Philips,633.82,4.8,330,High-quality storage from Philips. Perfect for everyday use.
+178,Lodge Deluxe Bedding,Home & Kitchen,Bedding,Lodge,47.86,3.7,67,High-quality bedding from Lodge. Perfect for everyday use.
+179,Philips Modern Bedding,Home & Kitchen,Bedding,Philips,188.01,3.3,276,Philips's latest bedding featuring advanced technology.
+180,Cuisinart Essential Storage,Home & Kitchen,Storage,Cuisinart,833.02,3.5,422,Top-rated storage designed for maximum performance.
+181,Philips Classic Cookware,Home & Kitchen,Cookware,Philips,807.17,3.9,38,Experience premium quality with this cookware by Philips.
+182,KitchenAid Modern Cookware,Home & Kitchen,Cookware,KitchenAid,967.76,4.6,187,High-quality cookware from KitchenAid. Perfect for everyday use.
+183,Black+Decker Premium Cookware,Home & Kitchen,Cookware,Black+Decker,275.49,3.2,188,Black+Decker's latest cookware featuring advanced technology.
+184,Black+Decker Classic Storage,Home & Kitchen,Storage,Black+Decker,121.72,3.5,12,Discover the perfect blend of style and functionality with Black+Decker.
+185,Philips Basic Storage,Home & Kitchen,Storage,Philips,233.05,3.1,421,Top-rated storage designed for maximum performance.
+186,Philips Modern Lighting,Home & Kitchen,Lighting,Philips,129.93,3.1,19,Philips's latest lighting featuring advanced technology.
+187,IKEA Pro Decor,Home & Kitchen,Decor,IKEA,246.28,4.1,198,Top-rated decor designed for maximum performance.
+188,OXO Advanced Bedding,Home & Kitchen,Bedding,OXO,427.84,4.5,79,Top-rated bedding designed for maximum performance.
+189,IKEA Deluxe Lighting,Home & Kitchen,Lighting,IKEA,621.42,4.9,143,High-quality lighting from IKEA. Perfect for everyday use.
+190,Philips Smart Lighting,Home & Kitchen,Lighting,Philips,451.73,4.9,437,Philips's latest lighting featuring advanced technology.
+191,OXO Classic Furniture,Home & Kitchen,Furniture,OXO,551.3,5.0,183,High-quality furniture from OXO. Perfect for everyday use.
+192,Philips Smart Decor,Home & Kitchen,Decor,Philips,968.68,4.9,421,Top-rated decor designed for maximum performance.
+193,OXO Smart Furniture,Home & Kitchen,Furniture,OXO,647.08,4.2,10,High-quality furniture from OXO. Perfect for everyday use.
+194,Philips Smart Cookware,Home & Kitchen,Cookware,Philips,988.99,4.6,105,High-quality cookware from Philips. Perfect for everyday use.
+195,Lodge Advanced Cookware,Home & Kitchen,Cookware,Lodge,219.05,3.4,445,Experience premium quality with this cookware by Lodge.
+196,Lodge Ultra Bedding,Home & Kitchen,Bedding,Lodge,791.81,4.2,141,Experience premium quality with this bedding by Lodge.
+197,Cuisinart Essential Appliances,Home & Kitchen,Kitchen Appliances,Cuisinart,801.54,3.2,443,High-quality kitchen appliances from Cuisinart. Perfect for everyday use.
+198,IKEA Classic Appliances,Home & Kitchen,Kitchen Appliances,IKEA,793.13,3.5,165,High-quality kitchen appliances from IKEA. Perfect for everyday use.
+199,Philips Premium Appliances,Home & Kitchen,Kitchen Appliances,Philips,139.86,3.8,58,High-quality kitchen appliances from Philips. Perfect for everyday use.
+200,Black+Decker Classic Decor,Home & Kitchen,Decor,Black+Decker,520.54,3.2,257,Experience premium quality with this decor by Black+Decker.
+201,IKEA Advanced Storage,Home & Kitchen,Storage,IKEA,312.11,4.3,15,High-quality storage from IKEA. Perfect for everyday use.
+202,Lodge Modern Decor,Home & Kitchen,Decor,Lodge,434.88,3.2,364,Top-rated decor designed for maximum performance.
+203,IKEA Classic Furniture,Home & Kitchen,Furniture,IKEA,614.17,3.1,140,Discover the perfect blend of style and functionality with IKEA.
+204,Cuisinart Advanced Lighting,Home & Kitchen,Lighting,Cuisinart,716.47,3.8,305,Discover the perfect blend of style and functionality with Cuisinart.
+205,Black+Decker Advanced Bedding,Home & Kitchen,Bedding,Black+Decker,611.35,3.2,359,High-quality bedding from Black+Decker. Perfect for everyday use.
+206,OXO Advanced Cookware,Home & Kitchen,Cookware,OXO,725.03,3.4,231,Experience premium quality with this cookware by OXO.
+207,Philips Deluxe Decor,Home & Kitchen,Decor,Philips,407.75,4.5,160,Top-rated decor designed for maximum performance.
+208,OXO Essential Bedding,Home & Kitchen,Bedding,OXO,383.69,3.3,472,Top-rated bedding designed for maximum performance.
+209,IKEA Pro Furniture,Home & Kitchen,Furniture,IKEA,106.83,3.2,378,IKEA's latest furniture featuring advanced technology.
+210,KitchenAid Advanced Cookware,Home & Kitchen,Cookware,KitchenAid,74.08,4.9,287,KitchenAid's latest cookware featuring advanced technology.
+211,IKEA Modern Lighting,Home & Kitchen,Lighting,IKEA,363.29,4.3,384,Top-rated lighting designed for maximum performance.
+212,OXO Premium Cookware,Home & Kitchen,Cookware,OXO,968.87,4.2,180,High-quality cookware from OXO. Perfect for everyday use.
+213,Cuisinart Smart Storage,Home & Kitchen,Storage,Cuisinart,167.41,4.0,433,High-quality storage from Cuisinart. Perfect for everyday use.
+214,Lodge Advanced Bedding,Home & Kitchen,Bedding,Lodge,377.05,4.5,293,Experience premium quality with this bedding by Lodge.
+215,Black+Decker Advanced Cookware,Home & Kitchen,Cookware,Black+Decker,974.93,4.6,314,Discover the perfect blend of style and functionality with Black+Decker.
+216,Cuisinart Essential Furniture,Home & Kitchen,Furniture,Cuisinart,43.52,3.5,390,Cuisinart's latest furniture featuring advanced technology.
+217,Philips Premium Bedding,Home & Kitchen,Bedding,Philips,193.68,3.3,336,Top-rated bedding designed for maximum performance.
+218,KitchenAid Premium Furniture,Home & Kitchen,Furniture,KitchenAid,105.38,4.1,192,Top-rated furniture designed for maximum performance.
+219,Philips Ultra Decor,Home & Kitchen,Decor,Philips,379.5,4.4,397,Discover the perfect blend of style and functionality with Philips.
+220,IKEA Premium Storage,Home & Kitchen,Storage,IKEA,168.25,4.5,25,High-quality storage from IKEA. Perfect for everyday use.
+221,Black+Decker Modern Bedding,Home & Kitchen,Bedding,Black+Decker,493.38,3.9,139,Experience premium quality with this bedding by Black+Decker.
+222,Cuisinart Pro Cookware,Home & Kitchen,Cookware,Cuisinart,355.0,3.2,347,Discover the perfect blend of style and functionality with Cuisinart.
+223,Cuisinart Essential Decor,Home & Kitchen,Decor,Cuisinart,59.74,3.8,306,High-quality decor from Cuisinart. Perfect for everyday use.
+224,KitchenAid Essential Furniture,Home & Kitchen,Furniture,KitchenAid,946.14,4.5,391,KitchenAid's latest furniture featuring advanced technology.
+225,Philips Pro Bedding,Home & Kitchen,Bedding,Philips,22.61,4.5,89,Experience premium quality with this bedding by Philips.
+226,Cuisinart Smart Decor,Home & Kitchen,Decor,Cuisinart,507.76,4.7,412,Cuisinart's latest decor featuring advanced technology.
+227,Black+Decker Premium Furniture,Home & Kitchen,Furniture,Black+Decker,444.68,3.9,39,Black+Decker's latest furniture featuring advanced technology.
+228,Black+Decker Basic Storage,Home & Kitchen,Storage,Black+Decker,413.36,4.3,148,High-quality storage from Black+Decker. Perfect for everyday use.
+229,IKEA Classic Decor,Home & Kitchen,Decor,IKEA,184.3,4.9,235,IKEA's latest decor featuring advanced technology.
+230,Black+Decker Pro Furniture,Home & Kitchen,Furniture,Black+Decker,254.67,4.2,268,High-quality furniture from Black+Decker. Perfect for everyday use.
+231,Lodge Essential Decor,Home & Kitchen,Decor,Lodge,749.62,3.4,398,Experience premium quality with this decor by Lodge.
+232,Cuisinart Pro Furniture,Home & Kitchen,Furniture,Cuisinart,537.65,3.4,397,Cuisinart's latest furniture featuring advanced technology.
+233,OXO Ultra Bedding,Home & Kitchen,Bedding,OXO,247.72,3.3,101,Experience premium quality with this bedding by OXO.
+234,KitchenAid Pro Storage,Home & Kitchen,Storage,KitchenAid,189.49,4.5,252,Top-rated storage designed for maximum performance.
+235,Cuisinart Basic Cookware,Home & Kitchen,Cookware,Cuisinart,457.17,4.8,289,Discover the perfect blend of style and functionality with Cuisinart.
+236,Lodge Classic Bedding,Home & Kitchen,Bedding,Lodge,163.69,3.1,226,Lodge's latest bedding featuring advanced technology.
+237,Philips Basic Cookware,Home & Kitchen,Cookware,Philips,70.33,4.0,158,Top-rated cookware designed for maximum performance.
+238,IKEA Premium Decor,Home & Kitchen,Decor,IKEA,378.21,3.6,330,High-quality decor from IKEA. Perfect for everyday use.
+239,Cuisinart Advanced Storage,Home & Kitchen,Storage,Cuisinart,393.72,4.2,488,High-quality storage from Cuisinart. Perfect for everyday use.
+240,Lodge Basic Decor,Home & Kitchen,Decor,Lodge,657.06,3.6,243,Discover the perfect blend of style and functionality with Lodge.
+241,IKEA Deluxe Appliances,Home & Kitchen,Kitchen Appliances,IKEA,116.95,4.8,175,High-quality kitchen appliances from IKEA. Perfect for everyday use.
+242,OXO Ultra Storage,Home & Kitchen,Storage,OXO,53.55,4.4,224,Discover the perfect blend of style and functionality with OXO.
+243,Cuisinart Ultra Storage,Home & Kitchen,Storage,Cuisinart,373.44,4.8,198,Top-rated storage designed for maximum performance.
+244,Philips Basic Cookware,Home & Kitchen,Cookware,Philips,66.58,4.3,171,High-quality cookware from Philips. Perfect for everyday use.
+245,IKEA Advanced Bedding,Home & Kitchen,Bedding,IKEA,683.2,3.6,370,Discover the perfect blend of style and functionality with IKEA.
+246,KitchenAid Classic Cookware,Home & Kitchen,Cookware,KitchenAid,95.28,4.3,469,KitchenAid's latest cookware featuring advanced technology.
+247,OXO Modern Bedding,Home & Kitchen,Bedding,OXO,142.02,4.4,43,OXO's latest bedding featuring advanced technology.
+248,Black+Decker Classic Storage,Home & Kitchen,Storage,Black+Decker,815.99,4.3,424,Discover the perfect blend of style and functionality with Black+Decker.
+249,OXO Modern Furniture,Home & Kitchen,Furniture,OXO,515.86,3.0,158,Experience premium quality with this furniture by OXO.
+250,Dove Deluxe Makeup,Beauty & Personal Care,Makeup,Dove,46.48,5.0,79,High-quality makeup from Dove. Perfect for everyday use.
+251,Neutrogena Pro Haircare,Beauty & Personal Care,Haircare,Neutrogena,106.46,4.1,378,Discover the perfect blend of style and functionality with Neutrogena.
+252,Olay Classic Skincare,Beauty & Personal Care,Skincare,Olay,176.51,4.2,305,Top-rated skincare designed for maximum performance.
+253,Nivea Ultra Makeup,Beauty & Personal Care,Makeup,Nivea,167.96,4.5,414,Experience premium quality with this makeup by Nivea.
+254,Gillette Premium Tools,Beauty & Personal Care,Tools,Gillette,88.06,4.4,121,Top-rated tools designed for maximum performance.
+255,Dove Deluxe Body,Beauty & Personal Care,Bath & Body,Dove,54.46,3.5,494,Top-rated bath & body designed for maximum performance.
+256,Nivea Classic Grooming,Beauty & Personal Care,Mens Grooming,Nivea,138.88,4.1,225,Top-rated mens grooming designed for maximum performance.
+257,Dove Modern Grooming,Beauty & Personal Care,Mens Grooming,Dove,105.55,3.8,82,Experience premium quality with this mens grooming by Dove.
+258,Maybelline Ultra Grooming,Beauty & Personal Care,Mens Grooming,Maybelline,175.87,3.1,246,Maybelline's latest mens grooming featuring advanced technology.
+259,Loreal Advanced Body,Beauty & Personal Care,Bath & Body,Loreal,171.72,3.6,390,Experience premium quality with this bath & body by Loreal.
+260,Gillette Advanced Haircare,Beauty & Personal Care,Haircare,Gillette,38.0,3.9,484,Experience premium quality with this haircare by Gillette.
+261,Gillette Classic Grooming,Beauty & Personal Care,Mens Grooming,Gillette,186.79,3.8,202,Discover the perfect blend of style and functionality with Gillette.
+262,Nivea Modern Haircare,Beauty & Personal Care,Haircare,Nivea,198.96,3.7,14,Nivea's latest haircare featuring advanced technology.
+263,Neutrogena Classic Skincare,Beauty & Personal Care,Skincare,Neutrogena,160.36,3.3,146,Top-rated skincare designed for maximum performance.
+264,Neutrogena Ultra Tools,Beauty & Personal Care,Tools,Neutrogena,154.18,3.9,315,High-quality tools from Neutrogena. Perfect for everyday use.
+265,Loreal Essential Skincare,Beauty & Personal Care,Skincare,Loreal,50.97,3.3,481,Discover the perfect blend of style and functionality with Loreal.
+266,Gillette Pro Body,Beauty & Personal Care,Bath & Body,Gillette,157.47,3.5,62,High-quality bath & body from Gillette. Perfect for everyday use.
+267,Gillette Basic Makeup,Beauty & Personal Care,Makeup,Gillette,96.85,3.2,463,Top-rated makeup designed for maximum performance.
+268,Maybelline Premium Body,Beauty & Personal Care,Bath & Body,Maybelline,130.07,4.2,367,Experience premium quality with this bath & body by Maybelline.
+269,Gillette Premium Haircare,Beauty & Personal Care,Haircare,Gillette,126.81,3.5,213,Experience premium quality with this haircare by Gillette.
+270,Olay Pro Tools,Beauty & Personal Care,Tools,Olay,109.46,3.7,488,Discover the perfect blend of style and functionality with Olay.
+271,Maybelline Advanced Body,Beauty & Personal Care,Bath & Body,Maybelline,115.29,3.8,240,High-quality bath & body from Maybelline. Perfect for everyday use.
+272,Gillette Classic Tools,Beauty & Personal Care,Tools,Gillette,58.19,3.0,403,High-quality tools from Gillette. Perfect for everyday use.
+273,Nivea Pro Haircare,Beauty & Personal Care,Haircare,Nivea,156.59,4.5,170,Experience premium quality with this haircare by Nivea.
+274,Dove Advanced Skincare,Beauty & Personal Care,Skincare,Dove,74.32,4.3,425,Top-rated skincare designed for maximum performance.
+275,Gillette Ultra Tools,Beauty & Personal Care,Tools,Gillette,164.18,3.1,397,Top-rated tools designed for maximum performance.
+276,Dove Smart Skincare,Beauty & Personal Care,Skincare,Dove,18.32,3.4,21,Dove's latest skincare featuring advanced technology.
+277,Maybelline Modern Haircare,Beauty & Personal Care,Haircare,Maybelline,197.93,4.1,129,High-quality haircare from Maybelline. Perfect for everyday use.
+278,Olay Smart Grooming,Beauty & Personal Care,Mens Grooming,Olay,64.36,4.7,24,Olay's latest mens grooming featuring advanced technology.
+279,Loreal Classic Haircare,Beauty & Personal Care,Haircare,Loreal,93.02,3.8,225,Top-rated haircare designed for maximum performance.
+280,Nivea Deluxe Haircare,Beauty & Personal Care,Haircare,Nivea,141.49,3.7,408,Discover the perfect blend of style and functionality with Nivea.
+281,Neutrogena Pro Haircare,Beauty & Personal Care,Haircare,Neutrogena,148.15,3.2,308,Experience premium quality with this haircare by Neutrogena.
+282,Dove Classic Body,Beauty & Personal Care,Bath & Body,Dove,29.49,3.7,151,Dove's latest bath & body featuring advanced technology.
+283,Maybelline Modern Fragrances,Beauty & Personal Care,Fragrances,Maybelline,41.66,3.9,228,High-quality fragrances from Maybelline. Perfect for everyday use.
+284,Neutrogena Classic Tools,Beauty & Personal Care,Tools,Neutrogena,126.82,3.9,327,High-quality tools from Neutrogena. Perfect for everyday use.
+285,Olay Modern Skincare,Beauty & Personal Care,Skincare,Olay,79.03,4.6,347,Experience premium quality with this skincare by Olay.
+286,Nivea Basic Skincare,Beauty & Personal Care,Skincare,Nivea,138.84,3.9,64,High-quality skincare from Nivea. Perfect for everyday use.
+287,Neutrogena Classic Makeup,Beauty & Personal Care,Makeup,Neutrogena,78.81,4.9,16,Discover the perfect blend of style and functionality with Neutrogena.
+288,Olay Deluxe Makeup,Beauty & Personal Care,Makeup,Olay,190.28,3.7,390,High-quality makeup from Olay. Perfect for everyday use.
+289,Nivea Advanced Body,Beauty & Personal Care,Bath & Body,Nivea,79.72,3.6,142,Experience premium quality with this bath & body by Nivea.
+290,Loreal Ultra Skincare,Beauty & Personal Care,Skincare,Loreal,104.82,3.8,287,High-quality skincare from Loreal. Perfect for everyday use.
+291,Neutrogena Essential Haircare,Beauty & Personal Care,Haircare,Neutrogena,143.77,3.4,313,Neutrogena's latest haircare featuring advanced technology.
+292,Gillette Smart Tools,Beauty & Personal Care,Tools,Gillette,33.3,4.7,231,Experience premium quality with this tools by Gillette.
+293,Gillette Pro Tools,Beauty & Personal Care,Tools,Gillette,164.0,4.9,163,Gillette's latest tools featuring advanced technology.
+294,Loreal Advanced Tools,Beauty & Personal Care,Tools,Loreal,113.01,4.8,435,Experience premium quality with this tools by Loreal.
+295,Olay Ultra Tools,Beauty & Personal Care,Tools,Olay,160.8,4.0,62,Experience premium quality with this tools by Olay.
+296,Nivea Smart Grooming,Beauty & Personal Care,Mens Grooming,Nivea,160.17,3.1,283,Discover the perfect blend of style and functionality with Nivea.
+297,Gillette Advanced Haircare,Beauty & Personal Care,Haircare,Gillette,34.66,4.8,33,Gillette's latest haircare featuring advanced technology.
+298,Olay Deluxe Fragrances,Beauty & Personal Care,Fragrances,Olay,109.88,4.5,421,Discover the perfect blend of style and functionality with Olay.
+299,Nivea Classic Skincare,Beauty & Personal Care,Skincare,Nivea,132.04,3.9,348,Discover the perfect blend of style and functionality with Nivea.
+300,Nivea Advanced Haircare,Beauty & Personal Care,Haircare,Nivea,131.56,3.4,494,Experience premium quality with this haircare by Nivea.
+301,Maybelline Premium Fragrances,Beauty & Personal Care,Fragrances,Maybelline,167.96,4.0,155,Experience premium quality with this fragrances by Maybelline.
+302,Dove Smart Makeup,Beauty & Personal Care,Makeup,Dove,75.74,4.9,458,Dove's latest makeup featuring advanced technology.
+303,Loreal Essential Grooming,Beauty & Personal Care,Mens Grooming,Loreal,47.3,4.9,140,Experience premium quality with this mens grooming by Loreal.
+304,Dove Basic Tools,Beauty & Personal Care,Tools,Dove,111.36,4.0,86,Discover the perfect blend of style and functionality with Dove.
+305,Nivea Ultra Body,Beauty & Personal Care,Bath & Body,Nivea,135.16,4.4,309,Nivea's latest bath & body featuring advanced technology.
+306,Maybelline Premium Grooming,Beauty & Personal Care,Mens Grooming,Maybelline,166.79,3.1,23,Discover the perfect blend of style and functionality with Maybelline.
+307,Olay Smart Haircare,Beauty & Personal Care,Haircare,Olay,155.72,3.8,327,High-quality haircare from Olay. Perfect for everyday use.
+308,Olay Advanced Fragrances,Beauty & Personal Care,Fragrances,Olay,65.04,4.9,247,Experience premium quality with this fragrances by Olay.
+309,Neutrogena Modern Grooming,Beauty & Personal Care,Mens Grooming,Neutrogena,66.51,3.1,30,Experience premium quality with this mens grooming by Neutrogena.
+310,Gillette Deluxe Fragrances,Beauty & Personal Care,Fragrances,Gillette,98.24,3.7,73,Gillette's latest fragrances featuring advanced technology.
+311,Olay Classic Grooming,Beauty & Personal Care,Mens Grooming,Olay,149.5,4.7,499,Top-rated mens grooming designed for maximum performance.
+312,Neutrogena Classic Makeup,Beauty & Personal Care,Makeup,Neutrogena,107.85,3.2,123,Top-rated makeup designed for maximum performance.
+313,Dove Deluxe Skincare,Beauty & Personal Care,Skincare,Dove,57.1,3.2,148,Top-rated skincare designed for maximum performance.
+314,Maybelline Modern Grooming,Beauty & Personal Care,Mens Grooming,Maybelline,57.17,4.7,81,Maybelline's latest mens grooming featuring advanced technology.
+315,Olay Classic Body,Beauty & Personal Care,Bath & Body,Olay,46.07,3.3,263,Top-rated bath & body designed for maximum performance.
+316,Dove Deluxe Fragrances,Beauty & Personal Care,Fragrances,Dove,14.4,4.9,258,Top-rated fragrances designed for maximum performance.
+317,Nivea Basic Makeup,Beauty & Personal Care,Makeup,Nivea,77.05,3.1,253,Discover the perfect blend of style and functionality with Nivea.
+318,Olay Deluxe Grooming,Beauty & Personal Care,Mens Grooming,Olay,64.29,3.0,55,Top-rated mens grooming designed for maximum performance.
+319,Dove Classic Makeup,Beauty & Personal Care,Makeup,Dove,155.13,3.7,205,High-quality makeup from Dove. Perfect for everyday use.
+320,Maybelline Smart Body,Beauty & Personal Care,Bath & Body,Maybelline,78.88,3.6,197,Discover the perfect blend of style and functionality with Maybelline.
+321,Neutrogena Advanced Fragrances,Beauty & Personal Care,Fragrances,Neutrogena,63.15,5.0,348,Discover the perfect blend of style and functionality with Neutrogena.
+322,Nivea Pro Skincare,Beauty & Personal Care,Skincare,Nivea,84.84,4.6,173,Discover the perfect blend of style and functionality with Nivea.
+323,Neutrogena Ultra Haircare,Beauty & Personal Care,Haircare,Neutrogena,47.82,4.0,256,High-quality haircare from Neutrogena. Perfect for everyday use.
+324,Loreal Ultra Skincare,Beauty & Personal Care,Skincare,Loreal,145.58,4.6,265,Top-rated skincare designed for maximum performance.
+325,Maybelline Advanced Makeup,Beauty & Personal Care,Makeup,Maybelline,36.56,4.9,163,Experience premium quality with this makeup by Maybelline.
+326,Maybelline Essential Fragrances,Beauty & Personal Care,Fragrances,Maybelline,122.81,4.0,260,Discover the perfect blend of style and functionality with Maybelline.
+327,Olay Basic Fragrances,Beauty & Personal Care,Fragrances,Olay,66.96,4.6,188,Olay's latest fragrances featuring advanced technology.
+328,Loreal Modern Tools,Beauty & Personal Care,Tools,Loreal,120.9,4.6,371,High-quality tools from Loreal. Perfect for everyday use.
+329,Gillette Essential Body,Beauty & Personal Care,Bath & Body,Gillette,193.74,4.6,397,Discover the perfect blend of style and functionality with Gillette.
+330,Nivea Premium Body,Beauty & Personal Care,Bath & Body,Nivea,120.87,3.3,322,Discover the perfect blend of style and functionality with Nivea.
+331,Neutrogena Modern Grooming,Beauty & Personal Care,Mens Grooming,Neutrogena,38.08,4.4,16,Discover the perfect blend of style and functionality with Neutrogena.
+332,Loreal Smart Tools,Beauty & Personal Care,Tools,Loreal,13.6,3.6,77,Top-rated tools designed for maximum performance.
+333,Adidas Modern Yoga,Sports & Outdoors,Yoga,Adidas,411.42,4.2,241,High-quality yoga from Adidas. Perfect for everyday use.
+334,Adidas Advanced Yoga,Sports & Outdoors,Yoga,Adidas,181.73,3.7,339,Top-rated yoga designed for maximum performance.
+335,Puma Classic Clothing,Sports & Outdoors,Outdoor Clothing,Puma,766.21,3.9,272,Puma's latest outdoor clothing featuring advanced technology.
+336,Under Armour Essential Clothing,Sports & Outdoors,Outdoor Clothing,Under Armour,495.86,3.4,126,Under Armour's latest outdoor clothing featuring advanced technology.
+337,Under Armour Smart Clothing,Sports & Outdoors,Outdoor Clothing,Under Armour,754.36,5.0,394,Under Armour's latest outdoor clothing featuring advanced technology.
+338,Adidas Deluxe Yoga,Sports & Outdoors,Yoga,Adidas,267.29,3.7,478,Adidas's latest yoga featuring advanced technology.
+339,Nike Basic Cycling,Sports & Outdoors,Cycling,Nike,547.77,3.8,202,Nike's latest cycling featuring advanced technology.
+340,Columbia Ultra Swimming,Sports & Outdoors,Swimming,Columbia,246.55,3.6,365,High-quality swimming from Columbia. Perfect for everyday use.
+341,Puma Essential Cycling,Sports & Outdoors,Cycling,Puma,602.92,3.4,423,Discover the perfect blend of style and functionality with Puma.
+342,Reebok Essential Cycling,Sports & Outdoors,Cycling,Reebok,127.07,4.2,300,Experience premium quality with this cycling by Reebok.
+343,Nike Advanced Camping,Sports & Outdoors,Camping,Nike,196.02,3.5,51,Top-rated camping designed for maximum performance.
+344,The North Face Deluxe Cycling,Sports & Outdoors,Cycling,The North Face,98.43,4.5,2,Discover the perfect blend of style and functionality with The North Face.
+345,Puma Deluxe Camping,Sports & Outdoors,Camping,Puma,392.41,3.4,493,Puma's latest camping featuring advanced technology.
+346,Under Armour Premium Cycling,Sports & Outdoors,Cycling,Under Armour,728.19,3.2,293,Experience premium quality with this cycling by Under Armour.
+347,The North Face Premium Clothing,Sports & Outdoors,Outdoor Clothing,The North Face,732.32,3.4,451,Experience premium quality with this outdoor clothing by The North Face.
+348,Columbia Modern Equipment,Sports & Outdoors,Fitness Equipment,Columbia,634.61,3.4,383,Columbia's latest fitness equipment featuring advanced technology.
+349,Nike Essential Equipment,Sports & Outdoors,Fitness Equipment,Nike,463.01,3.2,171,Nike's latest fitness equipment featuring advanced technology.
+350,The North Face Advanced Sports,Sports & Outdoors,Team Sports,The North Face,428.97,4.8,68,Discover the perfect blend of style and functionality with The North Face.
+351,Under Armour Smart Sports,Sports & Outdoors,Team Sports,Under Armour,650.87,3.7,374,Top-rated team sports designed for maximum performance.
+352,Under Armour Ultra Yoga,Sports & Outdoors,Yoga,Under Armour,30.99,3.7,151,Discover the perfect blend of style and functionality with Under Armour.
+353,Columbia Smart Yoga,Sports & Outdoors,Yoga,Columbia,156.89,4.7,459,Top-rated yoga designed for maximum performance.
+354,Puma Advanced Swimming,Sports & Outdoors,Swimming,Puma,275.78,3.8,48,Experience premium quality with this swimming by Puma.
+355,Puma Classic Camping,Sports & Outdoors,Camping,Puma,749.94,3.0,196,Experience premium quality with this camping by Puma.
+356,Columbia Essential Sports,Sports & Outdoors,Team Sports,Columbia,764.15,3.6,370,Discover the perfect blend of style and functionality with Columbia.
+357,Under Armour Classic Equipment,Sports & Outdoors,Fitness Equipment,Under Armour,560.36,3.1,60,Top-rated fitness equipment designed for maximum performance.
+358,Adidas Modern Cycling,Sports & Outdoors,Cycling,Adidas,555.14,4.8,454,Adidas's latest cycling featuring advanced technology.
+359,Nike Essential Yoga,Sports & Outdoors,Yoga,Nike,306.68,3.4,490,Experience premium quality with this yoga by Nike.
+360,Adidas Deluxe Sports,Sports & Outdoors,Team Sports,Adidas,603.23,4.2,212,Discover the perfect blend of style and functionality with Adidas.
+361,Columbia Advanced Sports,Sports & Outdoors,Team Sports,Columbia,645.56,4.7,390,Experience premium quality with this team sports by Columbia.
+362,Columbia Basic Yoga,Sports & Outdoors,Yoga,Columbia,701.05,3.2,228,Discover the perfect blend of style and functionality with Columbia.
+363,Under Armour Pro Yoga,Sports & Outdoors,Yoga,Under Armour,735.45,3.2,424,Discover the perfect blend of style and functionality with Under Armour.
+364,Adidas Basic Clothing,Sports & Outdoors,Outdoor Clothing,Adidas,438.59,3.3,437,Discover the perfect blend of style and functionality with Adidas.
+365,Nike Smart Sports,Sports & Outdoors,Team Sports,Nike,579.2,4.0,460,Discover the perfect blend of style and functionality with Nike.
+366,Columbia Premium Sports,Sports & Outdoors,Team Sports,Columbia,373.68,4.0,233,Discover the perfect blend of style and functionality with Columbia.
+367,Reebok Deluxe Equipment,Sports & Outdoors,Fitness Equipment,Reebok,544.76,3.6,11,Top-rated fitness equipment designed for maximum performance.
+368,Columbia Premium Cycling,Sports & Outdoors,Cycling,Columbia,601.73,4.2,23,Top-rated cycling designed for maximum performance.
+369,The North Face Pro Cycling,Sports & Outdoors,Cycling,The North Face,442.11,3.1,457,High-quality cycling from The North Face. Perfect for everyday use.
+370,Nike Essential Sports,Sports & Outdoors,Team Sports,Nike,338.92,4.5,392,Top-rated team sports designed for maximum performance.
+371,Puma Deluxe Cycling,Sports & Outdoors,Cycling,Puma,698.3,4.8,192,High-quality cycling from Puma. Perfect for everyday use.
+372,The North Face Advanced Yoga,Sports & Outdoors,Yoga,The North Face,123.73,4.7,60,Experience premium quality with this yoga by The North Face.
+373,Puma Advanced Clothing,Sports & Outdoors,Outdoor Clothing,Puma,119.33,5.0,427,High-quality outdoor clothing from Puma. Perfect for everyday use.
+374,Nike Essential Swimming,Sports & Outdoors,Swimming,Nike,381.14,4.4,217,Discover the perfect blend of style and functionality with Nike.
+375,Columbia Smart Sports,Sports & Outdoors,Team Sports,Columbia,213.06,3.7,141,Experience premium quality with this team sports by Columbia.
+376,Columbia Pro Yoga,Sports & Outdoors,Yoga,Columbia,45.13,4.3,314,High-quality yoga from Columbia. Perfect for everyday use.
+377,Adidas Pro Camping,Sports & Outdoors,Camping,Adidas,98.7,3.1,306,High-quality camping from Adidas. Perfect for everyday use.
+378,The North Face Premium Camping,Sports & Outdoors,Camping,The North Face,333.77,3.5,111,High-quality camping from The North Face. Perfect for everyday use.
+379,Reebok Essential Camping,Sports & Outdoors,Camping,Reebok,202.65,4.8,294,Reebok's latest camping featuring advanced technology.
+380,Reebok Classic Clothing,Sports & Outdoors,Outdoor Clothing,Reebok,204.79,4.8,338,Discover the perfect blend of style and functionality with Reebok.
+381,Puma Essential Camping,Sports & Outdoors,Camping,Puma,234.62,4.1,302,Experience premium quality with this camping by Puma.
+382,The North Face Modern Yoga,Sports & Outdoors,Yoga,The North Face,453.56,3.1,176,Top-rated yoga designed for maximum performance.
+383,Reebok Classic Swimming,Sports & Outdoors,Swimming,Reebok,563.12,3.8,153,Top-rated swimming designed for maximum performance.
+384,Columbia Advanced Camping,Sports & Outdoors,Camping,Columbia,389.34,4.7,153,Experience premium quality with this camping by Columbia.
+385,Puma Premium Swimming,Sports & Outdoors,Swimming,Puma,458.66,4.9,285,Discover the perfect blend of style and functionality with Puma.
+386,Puma Smart Camping,Sports & Outdoors,Camping,Puma,218.9,3.7,40,Top-rated camping designed for maximum performance.
+387,Under Armour Pro Swimming,Sports & Outdoors,Swimming,Under Armour,437.8,4.7,26,Under Armour's latest swimming featuring advanced technology.
+388,The North Face Basic Sports,Sports & Outdoors,Team Sports,The North Face,490.28,4.7,96,Discover the perfect blend of style and functionality with The North Face.
+389,The North Face Advanced Yoga,Sports & Outdoors,Yoga,The North Face,189.27,3.4,464,The North Face's latest yoga featuring advanced technology.
+390,Nike Smart Cycling,Sports & Outdoors,Cycling,Nike,750.98,4.9,60,Top-rated cycling designed for maximum performance.
+391,The North Face Basic Camping,Sports & Outdoors,Camping,The North Face,568.94,3.8,122,Discover the perfect blend of style and functionality with The North Face.
+392,Columbia Essential Cycling,Sports & Outdoors,Cycling,Columbia,316.92,4.1,183,Columbia's latest cycling featuring advanced technology.
+393,Under Armour Advanced Cycling,Sports & Outdoors,Cycling,Under Armour,708.59,3.9,411,Top-rated cycling designed for maximum performance.
+394,Columbia Classic Swimming,Sports & Outdoors,Swimming,Columbia,733.18,3.7,211,High-quality swimming from Columbia. Perfect for everyday use.
+395,Columbia Smart Clothing,Sports & Outdoors,Outdoor Clothing,Columbia,598.18,3.0,283,Discover the perfect blend of style and functionality with Columbia.
+396,The North Face Modern Clothing,Sports & Outdoors,Outdoor Clothing,The North Face,250.25,3.4,117,Top-rated outdoor clothing designed for maximum performance.
+397,Columbia Smart Clothing,Sports & Outdoors,Outdoor Clothing,Columbia,409.46,4.3,350,Columbia's latest outdoor clothing featuring advanced technology.
+398,Columbia Deluxe Cycling,Sports & Outdoors,Cycling,Columbia,773.88,4.3,251,Top-rated cycling designed for maximum performance.
+399,The North Face Classic Camping,Sports & Outdoors,Camping,The North Face,152.03,4.4,250,Experience premium quality with this camping by The North Face.
+400,The North Face Premium Clothing,Sports & Outdoors,Outdoor Clothing,The North Face,428.68,4.7,38,High-quality outdoor clothing from The North Face. Perfect for everyday use.
+401,Nike Modern Swimming,Sports & Outdoors,Swimming,Nike,127.24,4.3,34,Experience premium quality with this swimming by Nike.
+402,Adidas Advanced Equipment,Sports & Outdoors,Fitness Equipment,Adidas,375.69,3.1,326,Discover the perfect blend of style and functionality with Adidas.
+403,The North Face Deluxe Sports,Sports & Outdoors,Team Sports,The North Face,32.27,4.1,210,High-quality team sports from The North Face. Perfect for everyday use.
+404,Reebok Essential Equipment,Sports & Outdoors,Fitness Equipment,Reebok,437.88,3.6,257,Top-rated fitness equipment designed for maximum performance.
+405,Adidas Pro Swimming,Sports & Outdoors,Swimming,Adidas,736.08,4.0,123,Experience premium quality with this swimming by Adidas.
+406,Reebok Essential Clothing,Sports & Outdoors,Outdoor Clothing,Reebok,655.87,3.5,203,High-quality outdoor clothing from Reebok. Perfect for everyday use.
+407,Puma Deluxe Cycling,Sports & Outdoors,Cycling,Puma,460.7,5.0,115,Puma's latest cycling featuring advanced technology.
+408,Columbia Pro Yoga,Sports & Outdoors,Yoga,Columbia,529.91,4.7,388,High-quality yoga from Columbia. Perfect for everyday use.
+409,Puma Modern Equipment,Sports & Outdoors,Fitness Equipment,Puma,314.19,4.0,326,High-quality fitness equipment from Puma. Perfect for everyday use.
+410,Adidas Pro Yoga,Sports & Outdoors,Yoga,Adidas,409.89,3.9,401,Adidas's latest yoga featuring advanced technology.
+411,Columbia Pro Clothing,Sports & Outdoors,Outdoor Clothing,Columbia,717.94,4.8,117,Experience premium quality with this outdoor clothing by Columbia.
+412,The North Face Basic Swimming,Sports & Outdoors,Swimming,The North Face,390.89,3.1,38,The North Face's latest swimming featuring advanced technology.
+413,Reebok Premium Clothing,Sports & Outdoors,Outdoor Clothing,Reebok,159.9,4.7,8,Experience premium quality with this outdoor clothing by Reebok.
+414,Adidas Modern Clothing,Sports & Outdoors,Outdoor Clothing,Adidas,744.52,3.6,288,Experience premium quality with this outdoor clothing by Adidas.
+415,Columbia Modern Clothing,Sports & Outdoors,Outdoor Clothing,Columbia,548.09,4.1,196,Experience premium quality with this outdoor clothing by Columbia.
+416,Macmillan Pro Cooking,Books,Cooking,Macmillan,27.54,4.9,27,High-quality cooking from Macmillan. Perfect for everyday use.
+417,HarperCollins Pro History,Books,History,HarperCollins,20.33,4.5,488,Discover the perfect blend of style and functionality with HarperCollins.
+418,Hachette Classic History,Books,History,Hachette,6.33,3.5,230,Top-rated history designed for maximum performance.
+419,Random House Advanced Non-Fiction,Books,Non-Fiction,Random House,47.35,3.9,348,Discover the perfect blend of style and functionality with Random House.
+420,Scholastic Pro Self-Help,Books,Self-Help,Scholastic,39.75,3.6,126,High-quality self-help from Scholastic. Perfect for everyday use.
+421,Random House Ultra Fiction,Books,Fiction,Random House,22.1,4.6,78,Top-rated fiction designed for maximum performance.
+422,Random House Pro Science,Books,Science,Random House,9.12,4.9,227,Random House's latest science featuring advanced technology.
+423,Random House Pro Cooking,Books,Cooking,Random House,10.96,3.4,229,Discover the perfect blend of style and functionality with Random House.
+424,Simon & Schuster Modern Biography,Books,Biography,Simon & Schuster,9.65,3.2,283,High-quality biography from Simon & Schuster. Perfect for everyday use.
+425,Simon & Schuster Classic Biography,Books,Biography,Simon & Schuster,43.87,3.0,211,Top-rated biography designed for maximum performance.
+426,Penguin Advanced Cooking,Books,Cooking,Penguin,45.73,5.0,292,Discover the perfect blend of style and functionality with Penguin.
+427,Macmillan Modern Non-Fiction,Books,Non-Fiction,Macmillan,12.63,3.5,137,Top-rated non-fiction designed for maximum performance.
+428,Penguin Ultra Non-Fiction,Books,Non-Fiction,Penguin,24.56,3.8,247,High-quality non-fiction from Penguin. Perfect for everyday use.
+429,Random House Smart Science,Books,Science,Random House,37.44,4.0,315,Experience premium quality with this science by Random House.
+430,Penguin Ultra History,Books,History,Penguin,18.71,4.9,170,Discover the perfect blend of style and functionality with Penguin.
+431,Hachette Classic History,Books,History,Hachette,24.81,3.9,421,Discover the perfect blend of style and functionality with Hachette.
+432,Random House Classic Non-Fiction,Books,Non-Fiction,Random House,32.14,4.4,245,Random House's latest non-fiction featuring advanced technology.
+433,Scholastic Classic Non-Fiction,Books,Non-Fiction,Scholastic,18.12,4.4,251,Discover the perfect blend of style and functionality with Scholastic.
+434,HarperCollins Classic Cooking,Books,Cooking,HarperCollins,21.92,4.6,201,HarperCollins's latest cooking featuring advanced technology.
+435,Simon & Schuster Smart Fiction,Books,Fiction,Simon & Schuster,31.65,4.1,349,Discover the perfect blend of style and functionality with Simon & Schuster.
+436,Macmillan Deluxe Fiction,Books,Fiction,Macmillan,47.43,3.4,408,Macmillan's latest fiction featuring advanced technology.
+437,Macmillan Pro Cooking,Books,Cooking,Macmillan,41.85,4.6,209,Top-rated cooking designed for maximum performance.
+438,Macmillan Essential Non-Fiction,Books,Non-Fiction,Macmillan,15.89,4.3,366,Top-rated non-fiction designed for maximum performance.
+439,Scholastic Pro Cooking,Books,Cooking,Scholastic,25.21,4.2,298,Top-rated cooking designed for maximum performance.
+440,Simon & Schuster Modern Biography,Books,Biography,Simon & Schuster,29.46,4.6,184,Discover the perfect blend of style and functionality with Simon & Schuster.
+441,Macmillan Pro Biography,Books,Biography,Macmillan,9.92,3.5,340,Macmillan's latest biography featuring advanced technology.
+442,Macmillan Basic Non-Fiction,Books,Non-Fiction,Macmillan,6.99,5.0,346,Top-rated non-fiction designed for maximum performance.
+443,Random House Modern Cooking,Books,Cooking,Random House,9.77,3.2,113,Discover the perfect blend of style and functionality with Random House.
+444,Simon & Schuster Advanced Self-Help,Books,Self-Help,Simon & Schuster,31.12,4.2,228,Simon & Schuster's latest self-help featuring advanced technology.
+445,Scholastic Basic History,Books,History,Scholastic,36.07,3.3,12,Top-rated history designed for maximum performance.
+446,Random House Modern Fiction,Books,Fiction,Random House,46.42,3.2,425,Experience premium quality with this fiction by Random House.
+447,Random House Classic Science,Books,Science,Random House,25.49,3.4,247,Random House's latest science featuring advanced technology.
+448,Penguin Deluxe History,Books,History,Penguin,37.49,3.9,34,Penguin's latest history featuring advanced technology.
+449,Hachette Pro Fiction,Books,Fiction,Hachette,6.02,3.7,55,Experience premium quality with this fiction by Hachette.
+450,HarperCollins Advanced Self-Help,Books,Self-Help,HarperCollins,12.85,3.3,286,Top-rated self-help designed for maximum performance.
+451,HarperCollins Modern History,Books,History,HarperCollins,33.34,3.4,336,Top-rated history designed for maximum performance.
+452,Penguin Basic History,Books,History,Penguin,44.74,3.9,219,Top-rated history designed for maximum performance.
+453,Macmillan Smart Fiction,Books,Fiction,Macmillan,14.26,4.5,414,High-quality fiction from Macmillan. Perfect for everyday use.
+454,Penguin Advanced Biography,Books,Biography,Penguin,13.41,3.7,234,High-quality biography from Penguin. Perfect for everyday use.
+455,Macmillan Deluxe Science,Books,Science,Macmillan,28.75,4.3,305,Top-rated science designed for maximum performance.
+456,Scholastic Basic Biography,Books,Biography,Scholastic,10.14,3.7,234,Discover the perfect blend of style and functionality with Scholastic.
+457,Hachette Essential Non-Fiction,Books,Non-Fiction,Hachette,46.34,4.2,344,Experience premium quality with this non-fiction by Hachette.
+458,Penguin Smart Science,Books,Science,Penguin,18.74,3.4,355,Experience premium quality with this science by Penguin.
+459,Scholastic Modern Biography,Books,Biography,Scholastic,31.84,4.1,216,Experience premium quality with this biography by Scholastic.
+460,Macmillan Advanced History,Books,History,Macmillan,36.2,4.3,88,Discover the perfect blend of style and functionality with Macmillan.
+461,Scholastic Essential Non-Fiction,Books,Non-Fiction,Scholastic,11.31,3.6,230,Discover the perfect blend of style and functionality with Scholastic.
+462,Hachette Classic Fiction,Books,Fiction,Hachette,47.83,4.0,99,Top-rated fiction designed for maximum performance.
+463,Simon & Schuster Deluxe Biography,Books,Biography,Simon & Schuster,23.41,4.0,363,Top-rated biography designed for maximum performance.
+464,HarperCollins Pro History,Books,History,HarperCollins,30.44,4.6,112,HarperCollins's latest history featuring advanced technology.
+465,Random House Smart Fiction,Books,Fiction,Random House,29.19,3.3,234,Discover the perfect blend of style and functionality with Random House.
+466,Hachette Deluxe Self-Help,Books,Self-Help,Hachette,29.74,3.2,58,Hachette's latest self-help featuring advanced technology.
+467,Simon & Schuster Classic Cooking,Books,Cooking,Simon & Schuster,29.39,4.5,389,Top-rated cooking designed for maximum performance.
+468,HarperCollins Modern Biography,Books,Biography,HarperCollins,9.61,4.7,384,Experience premium quality with this biography by HarperCollins.
+469,Hachette Premium Science,Books,Science,Hachette,25.24,3.7,418,High-quality science from Hachette. Perfect for everyday use.
+470,Hachette Pro History,Books,History,Hachette,39.9,3.5,415,Discover the perfect blend of style and functionality with Hachette.
+471,Random House Basic Self-Help,Books,Self-Help,Random House,33.47,3.3,71,Experience premium quality with this self-help by Random House.
+472,HarperCollins Premium Cooking,Books,Cooking,HarperCollins,30.65,4.1,305,Discover the perfect blend of style and functionality with HarperCollins.
+473,Random House Essential Non-Fiction,Books,Non-Fiction,Random House,18.02,3.5,439,Discover the perfect blend of style and functionality with Random House.
+474,Hachette Pro Self-Help,Books,Self-Help,Hachette,11.1,4.5,210,High-quality self-help from Hachette. Perfect for everyday use.
+475,Hachette Ultra Science,Books,Science,Hachette,36.56,3.3,74,Hachette's latest science featuring advanced technology.
+476,HarperCollins Modern Cooking,Books,Cooking,HarperCollins,27.03,4.2,137,Top-rated cooking designed for maximum performance.
+477,Scholastic Pro History,Books,History,Scholastic,33.51,4.8,47,Top-rated history designed for maximum performance.
+478,Macmillan Essential Biography,Books,Biography,Macmillan,36.26,4.8,232,Top-rated biography designed for maximum performance.
+479,Simon & Schuster Premium Science,Books,Science,Simon & Schuster,44.1,4.7,47,Top-rated science designed for maximum performance.
+480,Macmillan Classic Self-Help,Books,Self-Help,Macmillan,43.25,4.6,203,Experience premium quality with this self-help by Macmillan.
+481,Hachette Smart History,Books,History,Hachette,27.26,3.6,145,Hachette's latest history featuring advanced technology.
+482,Simon & Schuster Ultra Biography,Books,Biography,Simon & Schuster,30.48,4.0,175,High-quality biography from Simon & Schuster. Perfect for everyday use.
+483,Penguin Deluxe Fiction,Books,Fiction,Penguin,5.73,4.9,80,Top-rated fiction designed for maximum performance.
+484,Penguin Modern History,Books,History,Penguin,14.1,4.4,67,Penguin's latest history featuring advanced technology.
+485,Hachette Essential Non-Fiction,Books,Non-Fiction,Hachette,9.2,3.7,42,Hachette's latest non-fiction featuring advanced technology.
+486,Macmillan Ultra Self-Help,Books,Self-Help,Macmillan,7.33,4.3,371,Experience premium quality with this self-help by Macmillan.
+487,Macmillan Pro History,Books,History,Macmillan,36.67,3.0,244,High-quality history from Macmillan. Perfect for everyday use.
+488,Simon & Schuster Smart Non-Fiction,Books,Non-Fiction,Simon & Schuster,28.37,3.9,4,Simon & Schuster's latest non-fiction featuring advanced technology.
+489,Penguin Modern Cooking,Books,Cooking,Penguin,36.23,4.0,117,Top-rated cooking designed for maximum performance.
+490,Macmillan Pro Fiction,Books,Fiction,Macmillan,9.64,3.7,153,Experience premium quality with this fiction by Macmillan.
+491,Hachette Ultra History,Books,History,Hachette,33.87,4.4,35,Discover the perfect blend of style and functionality with Hachette.
+492,Penguin Basic Biography,Books,Biography,Penguin,34.25,3.9,369,Experience premium quality with this biography by Penguin.
+493,Macmillan Ultra Self-Help,Books,Self-Help,Macmillan,46.4,4.2,226,Experience premium quality with this self-help by Macmillan.
+494,Penguin Ultra Fiction,Books,Fiction,Penguin,38.86,4.2,196,Penguin's latest fiction featuring advanced technology.
+495,Random House Ultra History,Books,History,Random House,16.15,4.3,127,Discover the perfect blend of style and functionality with Random House.
+496,Simon & Schuster Basic Biography,Books,Biography,Simon & Schuster,17.82,4.9,13,Simon & Schuster's latest biography featuring advanced technology.
+497,Simon & Schuster Basic Non-Fiction,Books,Non-Fiction,Simon & Schuster,27.93,4.5,151,High-quality non-fiction from Simon & Schuster. Perfect for everyday use.
+498,Hachette Smart Cooking,Books,Cooking,Hachette,27.27,3.2,255,Discover the perfect blend of style and functionality with Hachette.
